@@ -28,17 +28,6 @@ I'm Ahmad Shatnawi, known online as **Leeking**. I'm a developer who loves "HaCk
 
 ---
 
-## LeekMind
-
-**LeekMind – Where Software Engineering Meets Artificial Intelligence.**
-
-Check out **LeekMind**, our organization where we build and share projects at the intersection of software engineering, AI, and maybe maybe cybersecurity.
-
-**Explore LeekMind:** https://github.com/LeekMind  
-Check out the repositories, **star** what you like, and **follow the organization** to stay updated!
-
----
-
 <details>
 <summary>🥬 Why Leeks? — Good for Health & Smartness</summary>
 
