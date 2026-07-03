@@ -1,27 +1,28 @@
 # 👋 Hi, I'm Ahmad Shatnawi — aka **Leeking**
 
-Competitive Programmer | Software Engineer & AI Researcher | Cybersecurity Explorer
+Competitive Programmer | Software Engineer | Cybersecurity Explorer
 
 ---
 
 ## About Me
 
-I'm Ahmad Shatnawi, known online as **Leeking**. I'm a developer who loves "HaCkInG", building tools, solving hard problems, and mentoring others along the way.
+I'm Ahmad Shatnawi, known online as **Leeking**. I'm a developer who loves building tools, solving hard problems, and mentoring others along the way.
 
 ---
 
 ## Current Projects
 
-- **LeekHunter** — AI-powered bug detector VS Code extension.
-- **ICTD (Intracranial Tumor Detector)** — CNN-based medical AI system with over 85% detection accuracy.
-- **Small Projects for LeekMind**
+- **LeekCF-Ratings** — It's an extension for Codeforces that hides spoilers from unsolved problems.  
+- **ICTD (Intracranial Tumor Detector)** — CNN-based medical AI system with over 85% detection accuracy.  
+- **LeekHunter** — AI-powered bug detector VS Code extension.  
 
 ---
 
 ## Highlights
 
-- 🏆 Winner – BT Young Scientist International (2025)  
-- 🥇 1st Place – Jordan Young Scientist (JoYS)  
+- 🏆 Winner – BT Young Scientist International (2025)
+- 🏆 Winner – Jordan Freshers Coding Cup (2026)
+- 🥇 1st Place – Jordan Young Scientist (JoYS)
 - 🥇 2nd Worldwide, Gold and Silver Medal – National Junior Cyber Olympiad (NJCO)  
 - 🥈 Silver Medal – Jordanian Olympiad in AI  
 - 🧑‍🏫 Mentor – Robotics, Cybersecurity, and AI programs
@@ -49,11 +50,5 @@ Here’s why they’re the perfect symbol for Leeking:
 
 ---
 
-### 🤝 Let’s Collaborate!
 I love teaming up on projects in AI, dev tools, or security.  
 Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/ahmadshatnawi/) or Discord: `leeking.s`
-
----
-
-> “To Leek is to outthink, outbuild, and outlast.”  
-> — Leeking
