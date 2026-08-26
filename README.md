@@ -25,6 +25,7 @@ I'm Ahmad Shatnawi, known online as **Leeking**. I'm a developer who loves build
 - 🥇 1st Place – Jordan Young Scientist (JoYS)
 - 🥇 2nd Worldwide, Gold and Silver Medal – National Junior Cyber Olympiad (NJCO)  
 - 🥈 Silver Medal – Jordanian Olympiad in AI  
+- 🧑‍🏫 Competitive Programming Coach – Training JUST ACM teams, university and school students
 - 🧑‍🏫 Mentor – Robotics, Cybersecurity, and AI programs
 
 ---
