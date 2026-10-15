@@ -22,6 +22,7 @@ I'm Ahmad Shatnawi, known online as **Leeking**. I'm a developer who loves build
 - 🏆 Winner – BT Young Scientist International (2025)
 - 🏆 Winner – Jordan Freshers Coding Cup (2026)
 - 🥇 1st Place – Jordan Young Scientist (JoYS)
+- 🥇 1st Place – AI Future 26
 - 🥇 2nd Worldwide, Gold and Silver Medal – National Junior Cyber Olympiad (NJCO)  
 - 🥈 Silver Medal – Jordanian Olympiad in AI  
 - 🧑‍🏫 Competitive Programming Coach – Training JUST ACM teams, university and school students
