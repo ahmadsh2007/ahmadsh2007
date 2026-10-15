@@ -14,7 +14,6 @@ I'm Ahmad Shatnawi, known online as **Leeking**. I'm a developer who loves build
 
 - **LeekCF-Ratings** — It's an extension for Codeforces that hides spoilers from unsolved problems.  
 - **ICTD (Intracranial Tumor Detector)** — CNN-based medical AI system with over 85% detection accuracy.  
-- **LeekHunter** — AI-powered bug detector VS Code extension.  
 
 ---
 
