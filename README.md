@@ -47,8 +47,3 @@ Here’s why they’re the perfect symbol for Leeking:
 > Just like **Leeking**, leeks help you think sharper, build stronger, and stay ahead.
 
 </details>
-
----
-
-I love teaming up on projects in AI, dev tools, or security.  
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/ahmadshatnawi/) or Discord: `leeking.s`
